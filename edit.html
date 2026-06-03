@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Edit Expense</h1>
+
+<form method="POST">
+
+Title:
+<input type="text"
+name="title"
+value="{{ expense[1] }}">
+
+<br><br>
+
+Amount:
+<input type="number"
+name="amount"
+value="{{ expense[2] }}">
+
+<br><br>
+
+Category:
+<input type="text"
+name="category"
+value="{{ expense[3] }}">
+
+<br><br>
+
+Date:
+<input type="date"
+name="date"
+value="{{ expense[4] }}">
+
+<br><br>
+
+Note:
+
+<textarea name="note">{{ expense[5] }}</textarea>
+
+<br><br>
+
+<button type="submit">
+Update
+</button>
+
+</form>
